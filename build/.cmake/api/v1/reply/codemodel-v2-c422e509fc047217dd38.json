@@ -1,0 +1,444 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Project04_CameraCalib",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-Debug-29ac9d40c2ccb17f816f.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "DLT_method::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DLT_method-Debug-54e64f11a6d1c0c3bab8.json",
+					"name" : "DLT_method",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "DLT_method_v2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DLT_method_v2-Debug-a0a4ef78fb5bd0b6f87f.json",
+					"name" : "DLT_method_v2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-Debug-e8cd94e4de32620337fa.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Zhang_calculation::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Zhang_calculation-Debug-4def074da27c41bc22d1.json",
+					"name" : "Zhang_calculation",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Zhang_method::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Zhang_method-Debug-8dfd0a30d8c0c8adf6ec.json",
+					"name" : "Zhang_method",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "centroid_angle::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-centroid_angle-Debug-d48eee177074c37e2ec6.json",
+					"name" : "centroid_angle",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "decompose_P::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-decompose_P-Debug-874f8340f25a758cf339.json",
+					"name" : "decompose_P",
+					"projectIndex" : 0
+				}
+			]
+		},
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Release-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Project04_CameraCalib",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-Release-29ac9d40c2ccb17f816f.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "DLT_method::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DLT_method-Release-0b2838cfc3451cff53c6.json",
+					"name" : "DLT_method",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "DLT_method_v2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DLT_method_v2-Release-2de3675e4a6a7696c2c6.json",
+					"name" : "DLT_method_v2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-Release-e8cd94e4de32620337fa.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Zhang_calculation::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Zhang_calculation-Release-e432a840a8d6217e173f.json",
+					"name" : "Zhang_calculation",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Zhang_method::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Zhang_method-Release-4682846353d2fafbb0cc.json",
+					"name" : "Zhang_method",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "centroid_angle::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-centroid_angle-Release-3535b74301d38caad2ca.json",
+					"name" : "centroid_angle",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "decompose_P::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-decompose_P-Release-7da6d6c6a58b4bcb2b18.json",
+					"name" : "decompose_P",
+					"projectIndex" : 0
+				}
+			]
+		},
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-MinSizeRel-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"name" : "MinSizeRel",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Project04_CameraCalib",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-MinSizeRel-29ac9d40c2ccb17f816f.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "DLT_method::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DLT_method-MinSizeRel-8bf580d30656316b9f80.json",
+					"name" : "DLT_method",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "DLT_method_v2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DLT_method_v2-MinSizeRel-bea4ae0e4683f490d1ba.json",
+					"name" : "DLT_method_v2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-MinSizeRel-e8cd94e4de32620337fa.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Zhang_calculation::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Zhang_calculation-MinSizeRel-56dbdcc085ba8a8d6854.json",
+					"name" : "Zhang_calculation",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Zhang_method::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Zhang_method-MinSizeRel-e05dce8ad8e4580d66d8.json",
+					"name" : "Zhang_method",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "centroid_angle::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-centroid_angle-MinSizeRel-3ef90cccb24c5d2cad58.json",
+					"name" : "centroid_angle",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "decompose_P::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-decompose_P-MinSizeRel-5f3d51bd01fef8692f0f.json",
+					"name" : "decompose_P",
+					"projectIndex" : 0
+				}
+			]
+		},
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-RelWithDebInfo-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"name" : "RelWithDebInfo",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Project04_CameraCalib",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-RelWithDebInfo-29ac9d40c2ccb17f816f.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "DLT_method::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DLT_method-RelWithDebInfo-f6b02f58419f2e2f8fbd.json",
+					"name" : "DLT_method",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "DLT_method_v2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DLT_method_v2-RelWithDebInfo-9301bb06d3f10229b16a.json",
+					"name" : "DLT_method_v2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-RelWithDebInfo-e8cd94e4de32620337fa.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Zhang_calculation::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Zhang_calculation-RelWithDebInfo-9bfb1f9195b7f087bdb0.json",
+					"name" : "Zhang_calculation",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Zhang_method::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Zhang_method-RelWithDebInfo-cb61e5f3ebe17f5dfd1c.json",
+					"name" : "Zhang_method",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "centroid_angle::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-centroid_angle-RelWithDebInfo-c8559c83edfd44a05357.json",
+					"name" : "centroid_angle",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "decompose_P::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-decompose_P-RelWithDebInfo-fac294aecc6e8b434c57.json",
+					"name" : "decompose_P",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/doducnghia/Hcmut/Major/Computer_Vision/Projects/Project04-CameraCalib/build",
+		"source" : "D:/doducnghia/Hcmut/Major/Computer_Vision/Projects/Project04-CameraCalib"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}
